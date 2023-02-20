@@ -12,7 +12,7 @@
 `Get /api/users/`
 * returns the information for the user
 
-`GET /api/users/:id
+`GET /api/users/:id`
 * return the information of one user
 
 ### sessions
