@@ -2,7 +2,7 @@
 
 ## Database Schema 
 
-![image](https://user-images.githubusercontent.com/107587143/220212363-af994715-b445-4dba-8abc-755899af2ccb.png)
+![image](https://user-images.githubusercontent.com/107587143/220214526-c4175871-0b44-489e-b762-5e4f5b0172e1.png)
 
 
 ## Backend Routes
