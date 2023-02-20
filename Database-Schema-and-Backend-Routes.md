@@ -29,7 +29,7 @@
 
 * Logs in a user
 
-`DELETE /api/auth/
+`DELETE /api/auth/`
 * Logs out a user
 
 ### posts
@@ -56,7 +56,7 @@
 
 * gets all the comments from a specific post
 
-`PUT /api/comments/:id
+`PUT /api/comments/:id`
 
 * lets you edit a commment
 
