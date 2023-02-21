@@ -69,6 +69,10 @@
 
 ## Comments
 
+### viewing the comment
+*users should be able to view the comment that was posted
+  * I should be able to view the comment in the all comments section of the single post.
+
 ### creating a comment
 
 * The user should be able to create a comment on other posts that are not theirs, user must also be logged in to access the create comment.
