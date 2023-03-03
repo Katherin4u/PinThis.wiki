@@ -92,15 +92,15 @@
      * the comment should not show in the comment section of the post and other users shouldn't be able to view it.
 
 
-##Search
+## Search
 
 ### Get a search
 * The user is able to search for a specific post.
-  *I should be able to find anything that had the search item in the posts title or description.
+  * I should be able to find anything that had the search item in the posts title or description.
 
 ### Post a search
 
-*The User should be able to search for what they are looking for.
+* The User should be able to search for what they are looking for.
   * I should be able to input a search.
 
 
