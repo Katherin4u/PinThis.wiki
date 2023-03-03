@@ -24,10 +24,10 @@
 
 # Future Features
 
-## Following
+## Search
 
-* Logged in Users can follow and unfollow other users.
-* logged in users can view their followers and who they follow.
+* A user can input a search.
+* A user can see all of the posts that are related to the search input.
 
 ## Pins (likes)
 
